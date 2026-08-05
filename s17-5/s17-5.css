@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: url('https://images.unsplash.com/photo-1506146332389-18140dc7b2fb?q=80&w=1920&auto=format&fit=crop') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.page-title {
+    color: white;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+    font-weight: 300;
+}
+
+.login-card {
+    background: white;
+    width: 360px;
+    border-radius: 2px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.card-header {
+    background-color: #38b6ff;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.card-body {
+    padding: 30px 25px 15px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.card-body input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e1e1e1;
+    outline: none;
+    font-size: 13px;
+    color: #333;
+}
+
+.card-body input::placeholder {
+    color: #aaa;
+}
+
+.card-body button {
+    background-color: #ff5252;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: background 0.2s;
+}
+
+.card-body button:hover {
+    background-color: #e04545;
+}
+
+.card-footer {
+    text-align: center;
+    padding: 0 25px 25px 25px;
+}
+
+.or-text {
+    color: #38b6ff;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.social-btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.social-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.social-btn.fb { background-color: #6a82bd; }
+.social-btn.tw { background-color: #72c0ec; }
+.social-btn.gp { background-color: #e86e68; }
+
+.signup-text {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 6px;
+}
+
+.signup-text a, .forgot-link {
+    color: #72c0ec;
+    text-decoration: none;
+}
+
+.forgot-link {
+    font-size: 12px;
+}
+
+.copyright-text {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 12px;
+    margin-top: 40px;
+}
